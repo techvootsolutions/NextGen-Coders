@@ -1,0 +1,8 @@
+Main Point:
+    - This project will scan the project on the custom rule for the perticular language, and will give the report on the basis of the custom rule.
+    - The custom rule will be created by the user, and will be saved in the database.
+    - User add the ignore folders while upload the project and that folders will be ignored while scanning the project.
+
+Future Scope:
+    - currently upload the project via only public git reposetory, in the future, we will add the support for the private git reposetory.
+    - in the future, we will add the auto detection of the language of the project.
